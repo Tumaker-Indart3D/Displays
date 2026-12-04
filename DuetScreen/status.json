@@ -1,8 +1,0 @@
-{
-  "status": "pending-validated-binary",
-  "plannedVersion": "v1.0.0.1",
-  "install": "duetscreen-usb",
-  "filename": "DuetScreen.tar.gz",
-  "existingUpdateRepository": "Aitor01990/DuetScreen-macros",
-  "note": "No se publica una entrada instalable hasta disponer del paquete compilado y validado. Cambiar el canal de la pantalla requiere una compilación específica."
-}
